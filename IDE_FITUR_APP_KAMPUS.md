@@ -1,23 +1,16 @@
-# Log Ide Fitur untuk DTETI SuperApp 🚀
 
-Selamat datang di template repository untuk Studi Kasus 0.
 
-## Deskripsi Singkat SuperApp
+## Deskripsi Singkat FastRun97
 
-DTETI Kampus SuperApp adalah aplikasi fiktif yang bertujuan untuk mengintegrasikan berbagai layanan dan informasi penting bagi mahasiswa dan staf DTETI UGM dalam satu platform yang mudah diakses.
+FastRun97 adalah aplikasi Pencatatan yang bertujuan untuk membantu masyarakat terutama usaha dagang  yag terkendala keefesien waktu dalam menerima pesanan.
 
-## Format Pengajuan Ide Fitur
+## Ide Fitur
 
-Mohon ajukan ide fitur dengan format berikut di bawah salah satu kategori yang paling sesuai.
-Tambahkan ide Anda sebagai satu blok entri baru.
-
-Format & Contoh Pengajuan Ide Fitur:
-
-* **Nama Fitur:** Project Makan Bergizi Gratis [Nama Fitur yang diusulkan]
-* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mendapatkan makanan bergizi yang masih segar secara gratis setiap hari kerja di kampus. [Deskripsi Singkat]
-* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI [Contoh lain: Dosen, Staf, Alumni]
-* **Value Proposition:** Meningkatkan kesehatan mahasiswa dan mengurangi tingkat kekerasan. [Contoh lain: Mempermudah akses informasi, Meningkatkan kolaborasi antar mahasiswa]
-* **Diajukan oleh:** 123456
+* **FastRun97:** Aplikasi Pencatatan Pesanan Real-Time
+* **Deskripsi Singkat:** Aplikasi mobile/web untuk mencatat pesanan pelanggan secara real-time dengan notifikasi otomatis, riwayat transaksi lengkap, dan manajemen inventory sederhana untuk meningkatkan efisiensi operasional.
+* **Target Pengguna Utama:** Pemilik usaha dagang, warung makan, toko online, katering
+* **Value Proposition:** Meningkatkan efisiensi pencatatan pesanan, mengurangi human error, mempercepat proses fulfillment pesanan, meningkatkan kepuasan pelanggan
+* **Diajukan oleh:** 240004
 
 ## Kategori Ide Fitur
 
@@ -45,5 +38,6 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### E. Ide Inovatif Lainnya ✨
 <!-- START MENAMBAHKAN DI SINI -->
+
 
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
